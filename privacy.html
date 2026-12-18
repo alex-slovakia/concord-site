@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Concord</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg: #fbfbfd; --ink: #1d1d1f; --soft: #6e6e73; --line: rgba(0,0,0,.08); --card: rgba(255,255,255,.8); --violet: #7c75ff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000; --ink: #f5f5f7; --soft: #a1a1a6; --line: rgba(255,255,255,.12); --card: rgba(28,28,30,.8); } }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--violet); }
+  nav { display: flex; align-items: center; justify-content: space-between; max-width: 820px; margin: 0 auto; padding: 22px 24px; }
+  nav .brand { display: flex; gap: 10px; align-items: center; font-weight: 600; text-decoration: none; color: var(--ink); }
+  nav .brand img { width: 30px; height: 30px; }
+  article { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font: 700 clamp(38px, 6vw, 56px)/1.08 ui-serif, "New York", Georgia, serif; letter-spacing: -.02em; }
+  .date { color: var(--soft); margin-top: 12px; }
+  .summary { margin: 34px 0 10px; padding: 24px 26px; border: 1px solid var(--line); border-radius: 22px; background: var(--card); }
+  .summary strong { display: block; margin-bottom: 6px; }
+  h2 { font-size: 23px; letter-spacing: -.01em; margin: 40px 0 10px; }
+  p, li { color: var(--ink); }
+  ul { padding-left: 22px; margin-top: 8px; } li { margin: 6px 0; }
+  .muted { color: var(--soft); }
+  footer { border-top: 1px solid var(--line); max-width: 760px; margin: 0 auto; padding: 24px; color: var(--soft); font-size: 14px; }
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="./"><img src="icon.png" alt="">Concord</a>
+</nav>
+<article>
+  <h1>Privacy Policy</h1>
+  <p class="date">Effective 18 December 2026</p>
+
+  <div class="summary">
+    <strong>In short</strong>
+    Concord is a Mac app with no servers of its own. Your email goes from Google straight to your Mac and stays there. Concord doesn't sell your data, show ads, track you, or use your email to train AI.
+  </div>
+
+  <h2>What Concord is</h2>
+  <p>Concord is an app for macOS that brings together your email, your journal and your reading. This policy explains what Concord does with your information, in particular the Gmail data it can access with your permission.</p>
+
+  <h2>Data from your Google Account</h2>
+  <p>When you connect a Gmail account, you sign in on Google's own page and choose whether to allow Concord. Concord asks for one Gmail permission (<span class="muted">gmail.modify</span>) and uses it only to:</p>
+  <ul>
+    <li>show the messages in your inbox and search them;</li>
+    <li>organise them when you ask: archive, mark as read or unread, and move to the Bin;</li>
+    <li>unsubscribe you from a newsletter when you ask, using the unsubscribe link the sender provides.</li>
+  </ul>
+  <p>Concord does not send email on your behalf and never deletes email permanently. Images and trackers inside emails stay blocked until you choose to load them.</p>
+
+  <h2>Where your data is kept</h2>
+  <ul>
+    <li><strong>On your Mac only.</strong> Concord requests your mail directly from Google's servers. It keeps a cache of recent messages on your Mac so the inbox opens instantly. There is no Concord server, and your mail is never copied to one.</li>
+    <li><strong>Sign-ins in your Keychain.</strong> The access Google grants after you click Allow is stored in your Mac's Keychain, never in plain files.</li>
+    <li><strong>Encrypted per person.</strong> When several people use Concord on one Mac, each has their own separate data. A person who sets a password has their mail cache, chats and sign-ins encrypted on the Mac (AES-256-GCM with a key derived from their password).</li>
+  </ul>
+
+  <h2>AI features</h2>
+  <p>Concord's AI never reads your email on its own. Only when you choose to ask about a specific email is its text sent to the AI model you picked:</p>
+  <ul>
+    <li>models that run on your Mac (such as Ollama or Apple Intelligence) keep it on your Mac;</li>
+    <li>Claude or ChatGPT receive it through your own account with Anthropic or OpenAI, and their privacy terms apply.</li>
+  </ul>
+  <p>Concord never uses data from Google to develop, improve or train AI or machine-learning models.</p>
+
+  <h2>What Concord never does</h2>
+  <ul>
+    <li>sell or rent your data, or share it with advertisers or data brokers;</li>
+    <li>use your data for advertising, including personalised ads;</li>
+    <li>let people read your email, except you;</li>
+    <li>collect analytics, tracking or usage data.</li>
+  </ul>
+
+  <h2>Google API Services User Data Policy</h2>
+  <p>Concord's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>Disconnect</strong> any account in Concord's inbox. Concord then forgets its sign-in and its cached mail.</li>
+    <li><strong>Revoke access</strong> at any time in your Google Account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li><strong>Remove a person</strong> from Concord to move their data to the Trash and delete their sign-ins.</li>
+  </ul>
+
+  <h2>Other content</h2>
+  <p>Your journal and books are read from folders you choose, such as your Obsidian vault, and stay there. Book covers are looked up on Open Library using only the book's title and author.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be published on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy can be sent to the support email address shown on Google's sign-in screen for Concord.</p>
+</article>
+<footer>© 2026 Concord · <a href="./">Home</a></footer>
+</body>
+</html>
