@@ -33,15 +33,15 @@
 </nav>
 <article>
   <h1>Privacy Policy</h1>
-  <p class="date">Effective 19 December 2026</p>
+  <p class="date">Effective 22 December 2026</p>
 
   <div class="summary">
     <strong>In short</strong>
-    Concord is a Mac app with no servers of its own. Your email goes from Google straight to your Mac and stays there. Concord doesn't sell your data, show ads, track you, or use your email to train AI.
+    Concord is a Mac app. Your email goes from Google straight to your Mac and is kept there. If you switch on “Mail on the web”, you can also read and answer it in a browser. It then passes through Cloudflare, and the website keeps no copy. Concord doesn't sell your data, show ads, track you, or use your email to train AI.
   </div>
 
   <h2>What Concord is</h2>
-  <p>Concord is an app for macOS that brings together your email, your journal and your reading. This policy explains what Concord does with your information, in particular the Gmail data it can access with your permission.</p>
+  <p>Concord is an app for macOS that brings together your email, your journal and your reading. Invited people can also use Concord in a browser, at concord.kozovy.com. This policy explains what Concord does with your information, in particular the Gmail data it can access with your permission.</p>
 
   <h2>Data from your Google Account</h2>
   <p>When you connect a Gmail account, you sign in on Google's own page and choose whether to allow Concord. Concord asks for one Gmail permission (<span class="muted">gmail.modify</span>) and uses it only to:</p>
@@ -49,28 +49,40 @@
     <li>show the messages in your inbox and search them;</li>
     <li>organise them when you ask: archive, mark as read or unread, and move to the Bin;</li>
     <li>unsubscribe you from a newsletter when you ask, using the unsubscribe link the sender provides;</li>
-    <li>send a reply, only when you click Send.</li>
+    <li>send a reply, only when you click or tap Send.</li>
   </ul>
   <p>Concord never sends email on its own and never deletes email permanently. Concord blocks known trackers in emails. Other pictures load from the sender's server when you open the email.</p>
 
   <h2>Where your data is kept</h2>
   <ul>
-    <li><strong>On your Mac only.</strong> Concord requests your mail directly from Google's servers. It keeps a cache of recent messages on your Mac so the inbox opens instantly. There is no Concord server, and your mail is never copied to one.</li>
+    <li><strong>On your Mac.</strong> Concord requests your mail directly from Google's servers. It keeps a cache of recent messages on your Mac so the inbox opens instantly. Your mail is never copied to another server, also not to Concord's website.</li>
     <li><strong>Sign-ins in your Keychain.</strong> The access Google grants after you click Allow is stored in your Mac's Keychain, never in plain files.</li>
     <li><strong>Encrypted per person.</strong> When several people use Concord on one Mac, each has their own separate data. A person who sets a password has their mail cache, chats and sign-ins encrypted on the Mac (AES-256-GCM with a key derived from their password).</li>
   </ul>
 
   <h2>AI features</h2>
-  <p>Concord can sort your new email with an AI model that runs on your own Mac (through Ollama). It writes a one-line summary, notes what needs an answer, and drafts replies when you ask. The email text stays on your Mac, the AI can't send, delete, move or open anything, and each person can switch it off at any time.</p>
+  <p>Concord can sort your new email with an AI model that runs on your own Mac (through Ollama). It writes a one-line summary, notes what needs an answer, and drafts replies when you ask. You can also ask about your mail in your own words, like “When does my flight leave?”. The AI does all of this on your Mac, so no AI company sees your email. It can't send, delete, move or open anything, and each person can switch it off at any time.</p>
+  <p>While it drafts a reply, Concord can look up a simple fact on the web, such as a price or opening hours. Only a short search phrase leaves your Mac for that, never the email. It goes to DuckDuckGo, or to Wikipedia if DuckDuckGo doesn't answer. Concord shows you the phrase and where the answer comes from, and you can switch this off.</p>
   <p>When you open an email, Apple Intelligence or Ollama also writes a short summary of it and of the next one in the list. That happens on your Mac too.</p>
   <p>Claude or ChatGPT get an email's text only when you choose to ask them about that email. They receive it through your own account with Anthropic or OpenAI, and their privacy terms apply.</p>
   <p>Concord never uses data from Google to develop, improve or train AI or machine-learning models.</p>
+
+  <h2>Concord in a browser</h2>
+  <p>concord.kozovy.com is for invited people only.</p>
+  <ul>
+    <li><strong>Signing in.</strong> You sign in with Google. Concord receives your name, email address and Google account ID, and nothing else from your Google Account. If you aren't invited, nothing about you is stored.</li>
+    <li><strong>What the website keeps.</strong> What you add there, such as books, films, goals and notes. Covers and posters are looked up by title on Open Library and Wikipedia.</li>
+    <li><strong>Where that is.</strong> On a Mac with an encrypted disk that belongs to the person who runs Concord. Your journal and private notes are encrypted in your browser first. Even so, whoever runs a server can technically open what is stored on it.</li>
+    <li><strong>Mail.</strong> It's off until you switch on “Mail on the web” in the Mac app, and you can switch it off there at any time. After Google, you confirm it's you with Face ID, Touch ID or your device's passcode. Your browser then shows the email that's on the Mac. The website keeps none of it, only the devices you allowed and when you used them.</li>
+    <li><strong>Your password.</strong> If you have a password in Concord, your browser encrypts it so that only the Mac can read it.</li>
+    <li><strong>On the way.</strong> Cloudflare carries the connection between your browser and that Mac. It's encrypted up to Cloudflare, and again from there to the Mac. Cloudflare can technically see what passes through, including mail, and is told not to keep it.</li>
+  </ul>
 
   <h2>What Concord never does</h2>
   <ul>
     <li>sell or rent your data, or share it with advertisers or data brokers;</li>
     <li>use your data for advertising, including personalised ads;</li>
-    <li>let people read your email, except you;</li>
+    <li>let anyone read your email except you and, if someone set Concord up for you, that person until you choose a password of your own;</li>
     <li>collect analytics, tracking or usage data.</li>
   </ul>
 
@@ -82,6 +94,7 @@
     <li><strong>Disconnect</strong> any account in Concord's inbox. Concord then forgets its sign-in and its cached mail.</li>
     <li><strong>Revoke access</strong> at any time in your Google Account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
     <li><strong>Remove a person</strong> from Concord to move their data to the Trash and delete their sign-ins.</li>
+    <li><strong>Leave the website</strong> by writing to the support address below. Everything it keeps about you is then deleted within 30 days.</li>
   </ul>
 
   <h2>Other content</h2>
